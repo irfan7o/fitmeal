@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">FitMeal</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_food">Food</string>
+    <string name="nav_account">Account</string>
+    
+    <!-- Scan Screen -->
+    <string name="scan_title">Scan Product</string>
+    <string name="scan_mode_barcode">Barcode</string>
+    <string name="scan_mode_label">Label</string>
+    <string name="scan_barcode_hint">Point camera at product barcode</string>
+    <string name="scan_label_hint">Point camera at nutrition label</string>
+    <string name="capture_button">Capture</string>
+    <string name="use_sample_button">Use Sample</string>
+    <string name="scan_analyzing">Analyzing…</string>
+    <string name="barcode_detected">Barcode detected: %s</string>
+    
+    <!-- Scan Result Screen -->
+    <string name="result_title">Scan Result</string>
+    <string name="result_nutrients">Nutrients</string>
+    <string name="result_ingredients">Ingredients</string>
+    <string name="result_summary">Summary</string>
+    <string name="result_health_flags">Health Warnings</string>
+    <string name="result_recommendations">Recommendations</string>
+    <string name="result_ocr_text">OCR Text (Debug)</string>
+    <string name="save_product">Save Product</string>
+    <string name="product_saved">Product saved</string>
+    
+    <!-- Nutrients -->
+    <string name="nutrient_energy">Energy</string>
+    <string name="nutrient_protein">Protein</string>
+    <string name="nutrient_total_fat">Total Fat</string>
+    <string name="nutrient_saturated_fat">Saturated Fat</string>
+    <string name="nutrient_carbohydrate">Carbohydrate</string>
+    <string name="nutrient_sugar">Sugar</string>
+    <string name="nutrient_sodium">Sodium</string>
+    <string name="nutrient_per_serving">Per Serving</string>
+    <string name="nutrient_not_detected">—</string>
+    
+    <!-- Health Flags -->
+    <string name="flag_high_sugar">High Sugar</string>
+    <string name="flag_high_sodium">High Sodium</string>
+    <string name="flag_high_sat_fat">High Saturated Fat</string>
+    <string name="flag_contains_allergens">Contains Allergens</string>
+    
+    <!-- Food Screen -->
+    <string name="food_title">Meal Plan</string>
+    <string name="food_today">Today</string>
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_lunch">Lunch</string>
+    <string name="meal_dinner">Dinner</string>
+    <string name="meal_snack">Snack</string>
+    <string name="add_meal">Add</string>
+    <string name="no_meals">No meals yet</string>
+    <string name="select_product">Select Product</string>
+    <string name="no_products_saved">No products saved. Scan a product first.</string>
+    
+    <!-- Account Screen -->
+    <string name="account_title">Account</string>
+    <string name="profile_section">Profile</string>
+    <string name="goal_label">Goal</string>
+    <string name="goal_lose_weight">Lose Weight</string>
+    <string name="goal_maintain">Maintain Weight</string>
+    <string name="goal_gain_muscle">Gain Muscle</string>
+    
+    <string name="dietary_section">Dietary Preferences</string>
+    <string name="dietary_vegetarian">Vegetarian</string>
+    <string name="dietary_halal">Halal</string>
+    <string name="dietary_lactose_intolerant">Lactose Intolerant</string>
+    <string name="dietary_gluten_free">Gluten Free</string>
+    
+    <string name="conditions_section">Health Conditions</string>
+    <string name="condition_hypertension">Hypertension</string>
+    <string name="condition_diabetes">Diabetes</string>
+    <string name="condition_high_cholesterol">High Cholesterol</string>
+    
+    <string name="allergens_section">Allergens</string>
+    <string name="allergen_milk">Milk</string>
+    <string name="allergen_soy">Soy</string>
+    <string name="allergen_nuts">Nuts</string>
+    <string name="allergen_gluten">Gluten</string>
+    
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile saved</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_required">Camera permission is required to scan products</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="permission_denied">Permission denied. Enable in app settings.</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="error">Error</string>
+    <string name="loading">Loading…</string>
+</resources>

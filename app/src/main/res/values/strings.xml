@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">FitMeal</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_food">Makanan</string>
+    <string name="nav_account">Akun</string>
+    
+    <!-- Scan Screen -->
+    <string name="scan_title">Pindai Produk</string>
+    <string name="scan_mode_barcode">Barcode</string>
+    <string name="scan_mode_label">Label</string>
+    <string name="scan_barcode_hint">Arahkan kamera ke barcode produk</string>
+    <string name="scan_label_hint">Arahkan kamera ke label nutrisi</string>
+    <string name="capture_button">Ambil Gambar</string>
+    <string name="use_sample_button">Gunakan Contoh</string>
+    <string name="scan_analyzing">Menganalisis…</string>
+    <string name="barcode_detected">Barcode terdeteksi: %s</string>
+    
+    <!-- Scan Result Screen -->
+    <string name="result_title">Hasil Scan</string>
+    <string name="result_nutrients">Nutrisi</string>
+    <string name="result_ingredients">Komposisi</string>
+    <string name="result_summary">Ringkasan</string>
+    <string name="result_health_flags">Peringatan Kesehatan</string>
+    <string name="result_recommendations">Rekomendasi</string>
+    <string name="result_ocr_text">Teks OCR (Debug)</string>
+    <string name="save_product">Simpan Produk</string>
+    <string name="product_saved">Produk disimpan</string>
+    
+    <!-- Nutrients -->
+    <string name="nutrient_energy">Energi</string>
+    <string name="nutrient_protein">Protein</string>
+    <string name="nutrient_total_fat">Lemak Total</string>
+    <string name="nutrient_saturated_fat">Lemak Jenuh</string>
+    <string name="nutrient_carbohydrate">Karbohidrat</string>
+    <string name="nutrient_sugar">Gula</string>
+    <string name="nutrient_sodium">Natrium</string>
+    <string name="nutrient_per_serving">Per Takaran Saji</string>
+    <string name="nutrient_not_detected">—</string>
+    
+    <!-- Health Flags -->
+    <string name="flag_high_sugar">Gula Tinggi</string>
+    <string name="flag_high_sodium">Sodium Tinggi</string>
+    <string name="flag_high_sat_fat">Lemak Jenuh Tinggi</string>
+    <string name="flag_contains_allergens">Mengandung Alergen</string>
+    
+    <!-- Food Screen -->
+    <string name="food_title">Rencana Makan</string>
+    <string name="food_today">Hari Ini</string>
+    <string name="meal_breakfast">Sarapan</string>
+    <string name="meal_lunch">Makan Siang</string>
+    <string name="meal_dinner">Makan Malam</string>
+    <string name="meal_snack">Camilan</string>
+    <string name="add_meal">Tambah</string>
+    <string name="no_meals">Belum ada makanan</string>
+    <string name="select_product">Pilih Produk</string>
+    <string name="no_products_saved">Belum ada produk tersimpan. Scan produk terlebih dahulu.</string>
+    
+    <!-- Account Screen -->
+    <string name="account_title">Akun</string>
+    <string name="profile_section">Profil</string>
+    <string name="goal_label">Tujuan</string>
+    <string name="goal_lose_weight">Menurunkan Berat Badan</string>
+    <string name="goal_maintain">Menjaga Berat Badan</string>
+    <string name="goal_gain_muscle">Menambah Massa Otot</string>
+    
+    <string name="dietary_section">Preferensi Diet</string>
+    <string name="dietary_vegetarian">Vegetarian</string>
+    <string name="dietary_halal">Halal</string>
+    <string name="dietary_lactose_intolerant">Intoleran Laktosa</string>
+    <string name="dietary_gluten_free">Bebas Gluten</string>
+    
+    <string name="conditions_section">Kondisi Kesehatan</string>
+    <string name="condition_hypertension">Hipertensi</string>
+    <string name="condition_diabetes">Diabetes</string>
+    <string name="condition_high_cholesterol">Kolesterol Tinggi</string>
+    
+    <string name="allergens_section">Alergen</string>
+    <string name="allergen_milk">Susu</string>
+    <string name="allergen_soy">Kedelai</string>
+    <string name="allergen_nuts">Kacang</string>
+    <string name="allergen_gluten">Gluten</string>
+    
+    <string name="save_profile">Simpan Profil</string>
+    <string name="profile_saved">Profil disimpan</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_required">Izin kamera diperlukan untuk scan produk</string>
+    <string name="grant_permission">Berikan Izin</string>
+    <string name="permission_denied">Izin ditolak. Aktifkan di pengaturan aplikasi.</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="close">Tutup</string>
+    <string name="error">Error</string>
+    <string name="loading">Memuat…</string>
+</resources>
